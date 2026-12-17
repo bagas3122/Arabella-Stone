@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="4 Stages After School Verification on NELFUND Student Loan Portal">
+  <defs>
+    <linearGradient id="bgSoft" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#e2e8f0"/>
+    </linearGradient>
+    <filter id="tileSh" x="-10%" y="-10%" width="125%" height="125%">
+      <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#0f172a" flood-opacity="0.10"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="675" fill="url(#bgSoft)"/>
+
+  <rect x="60" y="42" width="1080" height="92" rx="16" fill="#064e3b"/>
+  <text x="600" y="85" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="29" font-weight="800">What Happens After NELFUND School Verification?</text>
+  <text x="600" y="115" text-anchor="middle" fill="#a7f3d0" font-family="Segoe UI, Arial, sans-serif" font-size="16">Four-stage progression from institution confirmation to final loan disbursement</text>
+
+  <line x1="180" y1="345" x2="1020" y2="345" stroke="#cbd5e1" stroke-width="6" stroke-dasharray="10 8"/>
+
+  <!-- Stage 1 -->
+  <g transform="translate(60, 182)" filter="url(#tileSh)">
+    <rect width="245" height="398" rx="18" fill="#ffffff" stroke="#e2e8f0"/>
+    <rect width="245" height="10" rx="5" fill="#10b981"/>
+    <circle cx="122" cy="64" r="32" fill="#d1fae5"/>
+    <text x="122" y="73" text-anchor="middle" fill="#047857" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="800">01</text>
+    <text x="122" y="126" text-anchor="middle" fill="#0f172a" font-family="Segoe UI, Arial, sans-serif" font-size="19" font-weight="700">Status Turns</text>
+    <text x="122" y="150" text-anchor="middle" fill="#0f172a" font-family="Segoe UI, Arial, sans-serif" font-size="19" font-weight="700">"Verified"</text>
+    <line x1="40" y1="174" x2="205" y2="174" stroke="#f1f5f9" stroke-width="2"/>
+    <text x="122" y="210" text-anchor="middle" fill="#475569" font-family="Segoe UI, Arial, sans-serif" font-size="14">Your school's bursary</text>
+    <text x="122" y="234" text-anchor="middle" fill="#475569" font-family="Segoe UI, Arial, sans-serif" font-size="14">or registry confirms</text>
+    <text x="122" y="258" text-anchor="middle" fill="#475569" font-family="Segoe UI, Arial, sans-serif" font-size="14">matric number, faculty,</text>
+    <text x="122" y="282" text-anchor="middle" fill="#475569" font-family="Segoe UI, Arial, sans-serif" font-size="14">and exact tuition fees.</text>
+    <rect x="32" y="326" width="181" height="40" rx="10" fill="#ecfdf5"/>
+    <text x="122" y="351" text-anchor="middle" fill="#047857" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">Institution Confirmed</text>
+  </g>
+
+  <!-- Stage 2 -->
+  <g transform="translate(338, 182)" filter="url(#tileSh)">
+    <rect width="245" height="398" rx="18" fill="#ffffff" stroke="#e2e8f0"/>
+    <rect width="245" height="10" rx="5" fill="#0284c7"/>
+    <circle cx="122" cy="64" r="32" fill="#e0f2fe"/>
+    <text x="122" y="73" text-anchor="middle" fill="#0369a1" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="800">02</text>
+    <text x="122" y="126" text-anchor="middle" fill="#0f172a" font-family="Segoe UI, Arial, sans-serif" font-size="19" font-weight="700">Backend Checks</text>
+    <text x="122" y="150" text-anchor="middle" fill="#0f172a" font-family="Segoe UI, Arial, sans-serif" font-size="19" font-weight="700">&amp; Evaluation</text>
+    <line x1="40" y1="174" x2="205" y2="174" stroke="#f1f5f9" stroke-width="2"/>
+    <text x="122" y="210" text-anchor="middle" fill="#475569" font-family="Segoe UI, Arial, sans-serif" font-size="14">NELFUND matches NIN</text>
+    <text x="122" y="234" text-anchor="middle" fill="#475569" font-family="Segoe UI, Arial, sans-serif" font-size="14">(NIMC), BVN (NIBSS),</text>
+    <text x="122" y="258" text-anchor="middle" fill="#475569" font-family="Segoe UI, Arial, sans-serif" font-size="14">and JAMB records to</text>
+    <text x="122" y="282" text-anchor="middle" fill="#475569" font-family="Segoe UI, Arial, sans-serif" font-size="14">eliminate duplicates.</text>
+    <rect x="32" y="326" width="181" height="40" rx="10" fill="#f0f9ff"/>
+    <text x="122" y="351" text-anchor="middle" fill="#0369a1" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">Automated Screening</text>
+  </g>
+
+  <!-- Stage 3 -->
+  <g transform="translate(616, 182)" filter="url(#tileSh)">
+    <rect width="245" height="398" rx="18" fill="#ffffff" stroke="#e2e8f0"/>
+    <rect width="245" height="10" rx="5" fill="#f59e0b"/>
+    <circle cx="122" cy="64" r="32" fill="#fef3c7"/>
+    <text x="122" y="73" text-anchor="middle" fill="#b45309" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="800">03</text>
+    <text x="122" y="126" text-anchor="middle" fill="#0f172a" font-family="Segoe UI, Arial, sans-serif" font-size="19" font-weight="700">"Approved" &amp;</text>
+    <text x="122" y="150" text-anchor="middle" fill="#0f172a" font-family="Segoe UI, Arial, sans-serif" font-size="19" font-weight="700">Sign GSI Form</text>
+    <line x1="40" y1="174" x2="205" y2="174" stroke="#f1f5f9" stroke-width="2"/>
+    <text x="122" y="210" text-anchor="middle" fill="#475569" font-family="Segoe UI, Arial, sans-serif" font-size="14">Once approved, log in</text>
+    <text x="122" y="234" text-anchor="middle" fill="#475569" font-family="Segoe UI, Arial, sans-serif" font-size="14">and digitally sign the</text>
+    <text x="122" y="258" text-anchor="middle" fill="#475569" font-family="Segoe UI, Arial, sans-serif" font-size="14">Loan Agreement and</text>
+    <text x="122" y="282" text-anchor="middle" fill="#475569" font-family="Segoe UI, Arial, sans-serif" font-size="14">GSI Mandate promptly.</text>
+    <rect x="32" y="326" width="181" height="40" rx="10" fill="#fffbeb"/>
+    <text x="122" y="351" text-anchor="middle" fill="#b45309" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">Action Required</text>
+  </g>
+
+  <!-- Stage 4 -->
+  <g transform="translate(894, 182)" filter="url(#tileSh)">
+    <rect width="245" height="398" rx="18" fill="#ffffff" stroke="#e2e8f0"/>
+    <rect width="245" height="10" rx="5" fill="#1d4ed8"/>
+    <circle cx="122" cy="64" r="32" fill="#dbeafe"/>
+    <text x="122" y="73" text-anchor="middle" fill="#1d4ed8" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="800">04</text>
+    <text x="122" y="126" text-anchor="middle" fill="#0f172a" font-family="Segoe UI, Arial, sans-serif" font-size="19" font-weight="700">Status Turns</text>
+    <text x="122" y="150" text-anchor="middle" fill="#0f172a" font-family="Segoe UI, Arial, sans-serif" font-size="19" font-weight="700">"Disbursed"</text>
+    <line x1="40" y1="174" x2="205" y2="174" stroke="#f1f5f9" stroke-width="2"/>
+    <text x="122" y="210" text-anchor="middle" fill="#475569" font-family="Segoe UI, Arial, sans-serif" font-size="14">Tuition is remitted</text>
+    <text x="122" y="234" text-anchor="middle" fill="#475569" font-family="Segoe UI, Arial, sans-serif" font-size="14">to your school; upkeep</text>
+    <text x="122" y="258" text-anchor="middle" fill="#475569" font-family="Segoe UI, Arial, sans-serif" font-size="14">allowance is paid to</text>
+    <text x="122" y="282" text-anchor="middle" fill="#475569" font-family="Segoe UI, Arial, sans-serif" font-size="14">your student bank acct.</text>
+    <rect x="32" y="326" width="181" height="40" rx="10" fill="#eff6ff"/>
+    <text x="122" y="351" text-anchor="middle" fill="#1d4ed8" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">Funds Released</text>
+  </g>
+
+  <text x="600" y="632" text-anchor="middle" fill="#475569" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600">Important: Funds cannot be disbursed until you sign the digital Loan Agreement &amp; GSI Mandate after approval.</text>
+</svg>
